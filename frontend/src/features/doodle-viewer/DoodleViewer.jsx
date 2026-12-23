@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import Loading from "../../components/Loading.jsx";
+import Loading from "../../Components/Loading.jsx";
 
 const DEFAULT_REACTIONS = [
   { id: "heart", emoji: "❤️", label: "Love it" },

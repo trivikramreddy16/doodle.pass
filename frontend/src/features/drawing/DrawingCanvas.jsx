@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import Loading from "../../components/Loading";
+import Loading from "../../Components/Loading";
 
 const INK_COLORS = [
   { id: "ink", value: "#2B2927", label: "Charcoal Ink" },
