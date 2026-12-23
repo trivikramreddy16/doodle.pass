@@ -3,6 +3,12 @@ import {
   CoffeeDoodle,
   PaperPlaneDoodle,
   SunshineDoodle,
+  FlowerDoodle,
+  PlantDoodle,
+  ButterflyDoodle,
+  MushroomDoodle,
+  MoonDoodle,
+  WateringCanDoodle,
 } from "./DoodleIllustrations";
 
 const PREVIEW_SAMPLES = [
@@ -26,6 +32,48 @@ const PREVIEW_SAMPLES = [
     Illustration: SunshineDoodle,
     from: "Somewhere",
     tag: "Sample #03",
+  },
+  {
+    prompt: "Little flower",
+    caption: "Growing at my own pace.",
+    Illustration: FlowerDoodle,
+    from: "Daydreamer",
+    tag: "Sample #04",
+  },
+  {
+    prompt: "Little plant",
+    caption: "A little love goes a long way.",
+    Illustration: PlantDoodle,
+    from: "Green soul",
+    tag: "Sample #05",
+  },
+  {
+    prompt: "Butterfly",
+    caption: "Somewhere between here and there.",
+    Illustration: ButterflyDoodle,
+    from: "Wanderer",
+    tag: "Sample #06",
+  },
+  {
+    prompt: "Tiny mushroom",
+    caption: "Magic grows in quiet places.",
+    Illustration: MushroomDoodle,
+    from: "Forest friend",
+    tag: "Sample #07",
+  },
+  {
+    prompt: "Little moon",
+    caption: "Meet me where the stars are.",
+    Illustration: MoonDoodle,
+    from: "Night owl",
+    tag: "Sample #08",
+  },
+  {
+    prompt: "Watering can",
+    caption: "Remember to water your dreams.",
+    Illustration: WateringCanDoodle,
+    from: "Little things",
+    tag: "Sample #09",
   },
 ];
 
@@ -65,7 +113,7 @@ export default function PreviewCard({ onStartDrawing }) {
               bg-[#FFD166] px-2 py-1 rounded-md
               text-zinc-900"
             >
-              SAMPLE POSTCARD
+              SAMPLE DOODLE
             </span>
 
             <button
