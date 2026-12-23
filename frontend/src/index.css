@@ -1,8 +1,8 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
 @import "tailwindcss";
+
 @theme {
-  --font-sans: "Fredoka", sans-serif;
+  --font-sans: "Patrick Hand", cursive;
 }
 
 :root {
@@ -15,8 +15,8 @@
   --border-subtle: #E2DDD2;
   --accent-pencil: #FFD166;
 
-  --font-sketch: "Fredoka", sans-serif;
-  --font-ui: "Fredoka", sans-serif;
+  --font-sketch: "Patrick Hand", cursive;
+  --font-ui: "Patrick Hand", cursive;
 }
 
 *,
@@ -26,7 +26,7 @@
 }
 
 html {
-  font-family: "Fredoka", sans-serif;
+  font-family: "Patrick Hand", cursive;
 }
 
 body {
@@ -35,8 +35,8 @@ body {
   min-height: 100vh;
   background-color: var(--bg-paper);
   color: var(--ink-primary);
-  font-family: "Fredoka", sans-serif;
-  font-size: 16px;
+  font-family: "Patrick Hand", cursive;
+  font-size: 18px;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
