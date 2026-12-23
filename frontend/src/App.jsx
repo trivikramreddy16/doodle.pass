@@ -6,7 +6,7 @@ import {
 } from "react";
 import Navbar from "./Components/Navbar.jsx";
 import Footer from "./Components/Footer.jsx";
-import Loading from "./components/Loading.jsx";
+import Loading from "./Components/Loading.jsx";
 import Button from "./Components/Button";
 import LandingPage from "./features/landing/LandingPage.jsx";
 import DoodleViewer from "./features/doodle-viewer/DoodleViewer.jsx";
