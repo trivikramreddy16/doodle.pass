@@ -4,7 +4,6 @@ const sketchStyle = {
   strokeWidth: 3,
   strokeLinecap: "round",
   strokeLinejoin: "round",
-  viewBox: "0 0 200 200",
 };
 
 export function CoffeeDoodle() {
@@ -131,7 +130,12 @@ export function SunshineDoodle() {
 }
 export function FlowerDoodle() {
   return (
-    <svg viewBox="0 0 200 200" fill="none">
+    <svg
+  viewBox="0 0 200 200"
+  className="w-44 h-44"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
       <g stroke="#27272A" strokeWidth="3" strokeLinecap="round">
         <path d="M100 88 Q96 125 105 170" />
         <path d="M102 139 Q72 112 62 137 Q76 158 102 145" />
@@ -156,7 +160,12 @@ export function FlowerDoodle() {
 
 export function PlantDoodle() {
   return (
-    <svg viewBox="0 0 200 200" fill="none">
+    <svg
+  viewBox="0 0 200 200"
+  className="w-44 h-44"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
       <g
         stroke="#27272A"
         strokeWidth="3"
@@ -181,7 +190,12 @@ export function PlantDoodle() {
 
 export function ButterflyDoodle() {
   return (
-    <svg viewBox="0 0 200 200" fill="none">
+    <svg
+  viewBox="0 0 200 200"
+  className="w-44 h-44"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
       <g
         stroke="#27272A"
         strokeWidth="3"
@@ -204,7 +218,12 @@ export function ButterflyDoodle() {
 
 export function MushroomDoodle() {
   return (
-    <svg viewBox="0 0 200 200" fill="none">
+    <svg
+  viewBox="0 0 200 200"
+  className="w-44 h-44"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
       <g
         stroke="#27272A"
         strokeWidth="3"
@@ -234,7 +253,12 @@ export function MushroomDoodle() {
 
 export function MoonDoodle() {
   return (
-    <svg viewBox="0 0 200 200" fill="none">
+    <svg
+  viewBox="0 0 200 200"
+  className="w-44 h-44"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
       <path
         d="M126 28 Q70 38 69 99 Q69 156 123 169
         Q78 180 48 143 Q15 100 46 57 Q78 20 126 28Z"
@@ -261,7 +285,12 @@ export function MoonDoodle() {
 
 export function WateringCanDoodle() {
   return (
-    <svg viewBox="0 0 200 200" fill="none">
+    <svg
+  viewBox="0 0 200 200"
+  className="w-44 h-44"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
       <g
         stroke="#27272A"
         strokeWidth="3"
