@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.fredoka-<uniquifier > {
+  font-family: "Fredoka", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+/* ==========================================================================
+   Design Tokens & Paper Palette
+   ========================================================================== */
+:root {
+  --bg-paper: #FAF8F5;
+  --bg-card: #FCFAF5;
+  --ink-primary: #2B2927;
+  --ink-secondary: #6B655D;
+  --ink-muted: #8C857B;
+  --border-sketch: #2B2927;
+  --border-subtle: #E2DDD2;
+  --accent-pencil: #FFD166;
+
+  --font-sketch: 'Patrick Hand', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif;
+  --font-ui: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* ==========================================================================
+   Reset & Base Document Rules
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-sketch);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Prevent accidental pull-to-refresh or rubber-band bounce while sketching */
+  overscroll-behavior-y: none;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Inherit fonts on form controls and buttons */
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   Touch-Action & Drawing Canvas Helpers
+   ========================================================================== */
+/* Apply to the <canvas> or drawing wrapper so finger/stylus strokes draw instead of scrolling */
+.canvas-touch-lock {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Apply to toolbar buttons so rapid taps (e.g. Undo/Redo) never trigger double-tap zoom */
+.no-tap-zoom {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ==========================================================================
+   Shared Sketchy Utility Classes
+   ========================================================================== */
+.paper-surface {
+  background-color: var(--bg-card);
+  border: 2px solid var(--border-sketch);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  box-shadow: 3px 4px 0px var(--border-sketch);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
